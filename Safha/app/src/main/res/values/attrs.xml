@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Every screen asks for these colours by name (for example ?attr/appBar).
+      Each theme in themes.xml fills them in with different values.
+      That is the whole trick behind theme swapping.
+    -->
+    <attr name="appBar" format="color" />       <!-- top bar -->
+    <attr name="appPage" format="color" />      <!-- the page you read on -->
+    <attr name="appCard" format="color" />      <!-- list cards -->
+    <attr name="appText" format="color" />      <!-- main text -->
+    <attr name="appAccent" format="color" />    <!-- icons and small labels -->
+    <attr name="appOnBar" format="color" />     <!-- text and icons on the top bar -->
+    <attr name="appOnAccent" format="color" />  <!-- text on top of an accent button -->
+</resources>

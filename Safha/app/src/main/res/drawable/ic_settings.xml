@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     One icon from the Simple Reader set.
+     Drawn on a 24x24 grid, 2dp clear of every edge, solid shapes only,
+     so it stays crisp at small sizes. It is painted white and tinted
+     with the theme colour by the layout that shows it.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M18.70,10.33 L21.82,10.09 L21.82,13.91 L18.70,13.67 L17.91,15.55 L20.29,17.59 L17.59,20.29 L15.55,17.91 L13.67,18.70 L13.91,21.82 L10.09,21.82 L10.33,18.70 L8.45,17.91 L6.41,20.29 L3.71,17.59 L6.09,15.55 L5.30,13.67 L2.18,13.91 L2.18,10.09 L5.30,10.33 L6.09,8.45 L3.71,6.41 L6.41,3.71 L8.45,6.09 L10.33,5.30 L10.09,2.18 L13.91,2.18 L13.67,5.30 L15.55,6.09 L17.59,3.71 L20.29,6.41 L17.91,8.45 Z"
+        android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+    <path
+        android:pathData="M15.20,12.00 L15.14,12.62 L14.96,13.22 L14.66,13.78 L14.26,14.26 L13.78,14.66 L13.22,14.96 L12.62,15.14 L12.00,15.20 L11.38,15.14 L10.78,14.96 L10.22,14.66 L9.74,14.26 L9.34,13.78 L9.04,13.22 L8.86,12.62 L8.80,12.00 L8.86,11.38 L9.04,10.78 L9.34,10.22 L9.74,9.74 L10.22,9.34 L10.78,9.04 L11.38,8.86 L12.00,8.80 L12.62,8.86 L13.22,9.04 L13.78,9.34 L14.26,9.74 L14.66,10.22 L14.96,10.78 L15.14,11.38 Z"
+        android:fillColor="#FFFFFF" android:fillType="evenOdd" />
+</vector>

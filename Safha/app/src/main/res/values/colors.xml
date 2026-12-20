@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================
+         Forest: the original palette Mohamed asked for.
+         This is the default theme. Nothing else uses these four.
+         ============================================================ -->
+    <color name="forest">#09251C</color>
+    <color name="copper">#A55704</color>
+    <color name="sand">#F3D2AF</color>
+    <color name="cream">#F8EADC</color>
+
+    <!-- ============================================================
+         Night: dark indigo, for reading in the dark.
+         ============================================================ -->
+    <color name="night_bar">#0B1026</color>
+    <color name="night_page">#131A3A</color>
+    <color name="night_card">#1E2757</color>
+    <color name="night_text">#E6E9F5</color>
+    <color name="night_accent">#7C9BFF</color>
+    <color name="night_on_bar">#C7D2FE</color>
+    <color name="night_on_accent">#0B1026</color>
+
+    <!-- ============================================================
+         Terracotta: warm burnt orange on soft ivory.
+         ============================================================ -->
+    <color name="terra_bar">#7A2E1E</color>
+    <color name="terra_page">#FDF2E9</color>
+    <color name="terra_card">#F6D9C4</color>
+    <color name="terra_text">#3B1A12</color>
+    <color name="terra_accent">#B4431F</color>
+    <color name="terra_on_bar">#FDEBDD</color>
+    <color name="terra_on_accent">#FDF2E9</color>
+
+    <!-- ============================================================
+         Slate: cool grey with a teal accent.
+         ============================================================ -->
+    <color name="slate_bar">#2F3E46</color>
+    <color name="slate_page">#F1F5F6</color>
+    <color name="slate_card">#CFDEE1</color>
+    <color name="slate_text">#1F2A2E</color>
+    <color name="slate_accent">#276B5F</color>
+    <color name="slate_on_bar">#DCE6E8</color>
+    <color name="slate_on_accent">#FFFFFF</color>
+</resources>

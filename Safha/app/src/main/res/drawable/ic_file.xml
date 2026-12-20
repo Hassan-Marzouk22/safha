@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     One icon from the Simple Reader set.
+     Drawn on a 24x24 grid, 2dp clear of every edge, solid shapes only,
+     so it stays crisp at small sizes. It is painted white and tinted
+     with the theme colour by the layout that shows it.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M5.60,3.20 L13.40,3.20 L18.40,8.20 L18.40,20.80 L5.60,20.80 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
